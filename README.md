@@ -44,3 +44,7 @@ Run the exe again to change settings, update or uninstall. Uninstalling re-enabl
 
 `agent/` is the MQTT logic and is tested against a real in-memory broker. The `*_windows.go` files
 (account, sessions, service, installer) can only be exercised on Windows.
+
+## License
+
+[MIT](LICENSE)
