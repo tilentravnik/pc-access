@@ -15,7 +15,8 @@ survives restarts and does not need the network once it is set.
 
 1. In Home Assistant: **Settings > People > Users > Add user**, for example `pcaccess`, with a
    long password, "Local access only" on and administrator off. Mosquitto accepts Home Assistant users.
-2. Build `dist/pcaccess.exe` (see below) and copy it to the PC. Sign in as **yourself** (an administrator) and double-click it.
+2. Download `pcaccess.exe` from the [latest release](https://github.com/tilentravnik/pc-access/releases/latest)
+   (or build it, see below) and copy it to the PC. Sign in as **yourself** (an administrator) and double-click it.
    It is not code-signed, so SmartScreen may ask: More info > Run anyway.
 3. Pick the user, enter the Home Assistant address and the login from step 1.
 4. Test: turn the switch off, check that Status says `blocked` and that the user cannot sign in. Turn it on again.
